@@ -1,0 +1,62 @@
+Information: Changed wire load model for 'mkDUT' from '(none)' to '8000'. (OPT-170)
+Information: Updating design information... (UID-85)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : mkDUT
+Version: U-2022.12
+Date   : Fri Sep 18 00:28:45 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed14rvt_base_ss0p72v125c (File: /home/tools/pdk/SAED14nm_EDK_03_2025/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db)
+
+
+Operating Conditions: ss0p72v125c   Library: saed14rvt_base_ss0p72v125c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+mkDUT                  8000              saed14rvt_base_ss0p72v125c
+
+
+Global Operating Voltage = 0.72 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  = 424.3695 uW   (34%)
+  Net Switching Power  = 814.7948 uW   (66%)
+                         ---------
+Total Dynamic Power    =   1.2392 mW  (100%)
+
+Cell Leakage Power     =  15.9316 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.2212            0.0000            0.0000            0.2212  (  17.63%)  i
+register       1.1565e-02        1.8356e-02        6.5453e+05        3.0576e-02  (   2.44%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.1916            0.7964        1.5277e+07            1.0033  (  79.94%)
+--------------------------------------------------------------------------------------------------
+Total              0.4244 mW         0.8148 mW     1.5931e+07 pW         1.2551 mW
+1

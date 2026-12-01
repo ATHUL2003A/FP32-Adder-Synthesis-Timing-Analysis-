@@ -1,0 +1,93 @@
+GNU gdb (GDB) Rocky Linux 8.2-20.el8.0.1
+Copyright (C) 2018 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Type "show copying" and "show warranty" for details.
+This GDB was configured as "x86_64-redhat-linux-gnu".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+    <http://www.gnu.org/software/gdb/documentation/>.
+
+For help, type "help".
+Type "apropos word" to search for commands related to "word".
+Attaching to process 3625167
+[New LWP 3625196]
+[New LWP 3625414]
+[New LWP 3625417]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+0x000015554e222e52 in waitpid () from /lib64/libc.so.6
+Missing separate debuginfos, use: yum debuginfo-install bzip2-libs-1.0.6-26.el8.x86_64 dbus-glib-0.110-2.el8.x86_64 dbus-libs-1.12.8-26.el8.x86_64 expat-2.2.5-13.el8_10.x86_64 flac-libs-1.3.2-11.el8.x86_64 glib2-2.56.4-164.el8.x86_64 glibc-2.28-251.el8_10.27.x86_64 gmp-6.1.2-12.el8.x86_64 gnutls-3.6.16-8.el8_10.2.x86_64 graphite2-1.3.10-10.el8.x86_64 gsm-1.0.17-5.el8.x86_64 jbigkit-libs-2.1-14.el8.x86_64 keyutils-libs-1.5.10-9.el8.x86_64 krb5-libs-1.18.2-27.el8_10.x86_64 libICE-1.0.9-15.el8.x86_64 libSM-1.2.3-1.el8.x86_64 libX11-1.6.8-9.el8_10.x86_64 libX11-xcb-1.6.8-9.el8_10.x86_64 libXScrnSaver-1.2.3-1.el8.x86_64 libXcomposite-0.4.4-14.el8.x86_64 libXcursor-1.1.15-3.el8.x86_64 libXext-1.3.4-1.el8.x86_64 libXfixes-5.0.3-7.el8.x86_64 libXft-2.3.3-1.el8.x86_64 libXrandr-1.5.2-1.el8.x86_64 libXrender-0.9.10-7.el8.x86_64 libXtst-1.2.3-7.el8.x86_64 libasyncns-0.8-14.el8.x86_64 libblkid-2.32.1-46.el8.x86_64 libcap-2.48-6.el8_9.x86_64 libcom_err-1.45.6-5.el8.x86_64 libffi-3.1-24.el8.x86_64 libgcrypt-1.8.5-7.el8_6.x86_64 libglvnd-glx-1.3.4-2.el8.x86_64 libgpg-error-1.31-1.el8.x86_64 libmount-2.32.1-46.el8.x86_64 libogg-1.3.2-10.el8.x86_64 libpng12-1.2.57-5.el8.x86_64 libselinux-2.9-8.el8.x86_64 libsndfile-1.0.28-16.el8_10.x86_64 libtasn1-4.13-4.el8_7.x86_64 libtiff-4.0.9-33.el8_10.x86_64 libuuid-2.32.1-46.el8.x86_64 libxcb-1.13.1-1.el8.x86_64 lz4-libs-1.8.3-3.el8_4.x86_64 nettle-3.4.1-7.el8.x86_64 openssl-libs-1.1.1k-12.el8_9.x86_64 pcre-8.42-6.el8.x86_64 pcre2-10.32-3.el8_6.x86_64 pulseaudio-libs-14.0-4.el8.x86_64 pulseaudio-libs-glib2-14.0-4.el8.x86_64 sqlite-libs-3.26.0-19.el8_9.x86_64
+(gdb) (gdb) 
+Thread 4 (Thread 0x155530c9f700 (LWP 3625417)):
+#0  0x000015555184e371 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libpthread.so.0
+#1  0x00001555502729f7 in QWaitCondition::wait(QMutex*, QDeadlineTimer) () from /home/tools/pd_tools/syn/U-2022.12/linux64/syn/bin/../shlib/qt/libQt5Core.so.5
+#2  0x000015555026fece in ?? () from /home/tools/pd_tools/syn/U-2022.12/linux64/syn/bin/../shlib/qt/libQt5Core.so.5
+#3  0x000015555026cb96 in ?? () from /home/tools/pd_tools/syn/U-2022.12/linux64/syn/bin/../shlib/qt/libQt5Core.so.5
+#4  0x00000000134144b9 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#5  0x00001555518481ca in start_thread () from /lib64/libpthread.so.0
+#6  0x000015554e154953 in clone () from /lib64/libc.so.6
+
+Thread 3 (Thread 0x155531e39700 (LWP 3625414)):
+#0  0x000015554e2230a8 in nanosleep () from /lib64/libc.so.6
+#1  0x000015554e222fae in sleep () from /lib64/libc.so.6
+#2  0x000000000db57650 in SNPSee_616b6e047c741ff1baf571efe85d3536eac68d027a1be0e0030a066449e92897 ()
+#3  0x000000000db571ed in SNPSee_b5b74bb29e23928e271a046254d5c62e ()
+#4  0x0000000012a81ef0 in SNPSee_3da1e8e388eef22c4cad96049bb507e323902e731626b6f85a1de23e01dcfb84 ()
+#5  <signal handler called>
+#6  0x000000000e7bc442 in SNPSee_a25d298e2b016d95e15d0e9c694b3621 ()
+#7  0x000000000e7b0e3f in SNPSee_3220936e49a071e6 ()
+#8  0x000000000d461d07 in SNPSee_28fea45a5669fbb52259124ffad422f4 ()
+#9  0x000000000d46341e in SNPSee_ad1b70cf0f834544c0d4f2f6b5c47df572dc4d4f90f1aef9c67d522ad50ad104293684b91366cb046501e16e3a6821de ()
+#10 <signal handler called>
+#11 0x000015554e24dae1 in poll () from /lib64/libc.so.6
+#12 0x000015554fbcc6ff in _xcb_conn_wait () from /lib64/libxcb.so.1
+#13 0x000015554fbce38a in xcb_wait_for_event () from /lib64/libxcb.so.1
+#14 0x0000155533f738d8 in ?? () from /home/tools/pd_tools/syn/U-2022.12/linux64/syn/shlib/plugins/platforms/../../qt/libQt5XcbQpa.so.5
+#15 0x000015555026cb96 in ?? () from /home/tools/pd_tools/syn/U-2022.12/linux64/syn/bin/../shlib/qt/libQt5Core.so.5
+#16 0x00000000134144b9 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#17 0x00001555518481ca in start_thread () from /lib64/libpthread.so.0
+#18 0x000015554e154953 in clone () from /lib64/libc.so.6
+
+Thread 2 (Thread 0x155541e76700 (LWP 3625196)):
+#0  0x000015554e25021f in select () from /lib64/libc.so.6
+#1  0x000000000d51d296 in SNPSee_554ec7c90557bab679d871cd58526530 ()
+#2  0x00000000134144b9 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00001555518481ca in start_thread () from /lib64/libpthread.so.0
+#4  0x000015554e154953 in clone () from /lib64/libc.so.6
+
+Thread 1 (Thread 0x15554256fe40 (LWP 3625167)):
+#0  0x000015554e222e52 in waitpid () from /lib64/libc.so.6
+#1  0x000015554e1767c7 in do_system () from /lib64/libc.so.6
+#2  0x000000001344a64d in SNPSee_4f1eca636f186904 ()
+#3  0x0000000013416593 in SNPSee_216f3c2f4c55dbceb170dcb7639b9c2cdd496024a8e266b98132685c735317487fd2aa296d8a7317 ()
+#4  0x0000000013417f83 in SNPSee_216f3c2f4c55dbceb170dcb7639b9c2cdd496024a8e266b98132685c73531748e1eb9162e9fd7182 ()
+#5  0x0000000000cc761a in SNPSee_f1ee00d2049be34bc9fa2aabd0709c661b77ea09a2cd7785 ()
+#6  0x000000000db56d81 in SNPSee_b0111077a1564ec2f03c23d0bb102089cced107fffe7abc9 ()
+#7  0x000000000db576ea in SNPSee_616b6e047c741ff1baf571efe85d3536eac68d027a1be0e0030a066449e92897 ()
+#8  0x000000000db571ed in SNPSee_b5b74bb29e23928e271a046254d5c62e ()
+#9  0x0000000012a81ef0 in SNPSee_3da1e8e388eef22c4cad96049bb507e323902e731626b6f85a1de23e01dcfb84 ()
+#10 <signal handler called>
+#11 0x000000000e5d71df in SNPSee_5e0297cd5431cff9eb96f20ffd4871d4e34fe7c118b37baa ()
+#12 0x000000000e5d768e in SNPSee_9827ac744595176cf32468d4661cd7106941cc52978d8902b36405fd888bf23f44dbb15ad62d1e6638b95107546cf453 ()
+#13 0x000000000e7b08c5 in SNPSee_d425dec751342c86 ()
+#14 0x000000000e7b0e57 in SNPSee_3220936e49a071e6 ()
+#15 0x000000000d461d07 in SNPSee_28fea45a5669fbb52259124ffad422f4 ()
+#16 0x000000000d46341e in SNPSee_ad1b70cf0f834544c0d4f2f6b5c47df572dc4d4f90f1aef9c67d522ad50ad104293684b91366cb046501e16e3a6821de ()
+#17 <signal handler called>
+#18 0x0000155551851e20 in nanosleep () from /lib64/libpthread.so.0
+#19 0x0000000001387d15 in SNPSee_80051c3e017cbcc0e527ada7eaf06b628ebb3290689b73b98b5c8979b8a944fddf301789f3c04ee9e18e02a6e8dc8c8cc8d90585d03a00ea2c8799e295df6dd58edeea89405a17bcdadbde37f16eda3e ()
+#20 0x00001555504523bb in QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/tools/pd_tools/syn/U-2022.12/linux64/syn/bin/../shlib/qt/libQt5Core.so.5
+#21 0x000015555045a083 in QCoreApplication::exec() () from /home/tools/pd_tools/syn/U-2022.12/linux64/syn/bin/../shlib/qt/libQt5Core.so.5
+#22 0x000000000240b10f in SNPSee_b81f4656f0d7d3ca1b0bca755b60caea2cb50375ef5e9df280c2a7ba1e2ca19f7750e3d580600edd04a01dc4363d697fcd6b18c4d0ab558c ()
+#23 0x0000000002e49a8f in SNPSee_76d6cca1ef29382ca84b036280d53dca ()
+#24 0x0000000000ccbf46 in SNPSee_a8c67c391924da59bb0a6e836c77e2d8 ()
+#25 0x0000000000be2c89 in SNPSee_5a24f30b88271223 ()
+#26 0x000015554e155865 in __libc_start_main () from /lib64/libc.so.6
+#27 0x0000000000cc54be in SNPSee_d06eed713327be76 ()
+(gdb) Detaching from program: /home/tools/pd_tools/syn/U-2022.12/linux64/syn/bin/common_shell_exec, process 3625167
+[Inferior 1 (process 3625167) detached]
+(gdb) 

@@ -1,0 +1,20 @@
+ 
+****************************************
+check_design summary:
+Version:     U-2022.12
+Date:        Thu Sep 17 23:27:00 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                               3
+    Cells do not drive (LINT-1)                                     1
+    Connected to power or ground (LINT-32)                          2
+--------------------------------------------------------------------------------
+
+Warning: In design 'mkDUT', cell 'B_30' does not drive any nets. (LINT-1)
+Warning: In design 'mkDUT', a pin on submodule 'adder_ff_input' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'CLR' is connected to logic 0. 
+Warning: In design 'mkDUT', a pin on submodule 'adder_ff_output' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'CLR' is connected to logic 0. 
+1

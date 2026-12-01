@@ -1,0 +1,721 @@
+Warning: duplicate option '-nosplit' overrides previous value. (CMD-018)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -input_pins
+        -nets
+        -group f2o
+        -max_paths 20
+        -transition_time
+        -capacitance
+Design : mkDUT
+Version: U-2022.12
+Date   : Thu Sep 17 23:44:30 2026
+****************************************
+
+Operating Conditions: ss0p72v125c   Library: saed14rvt_base_ss0p72v125c
+Wire Load Model Mode: top
+
+  Startpoint: adder_ff_input/full_reg_reg
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: RDY_ma_put_operands
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_input/full_reg_reg/CK (SAEDRVT14_FDP_V2_1)               0.00      0.00       0.00 r
+  adder_ff_input/full_reg_reg/Q (SAEDRVT14_FDP_V2_1)                0.12      0.14       0.14 r
+  adder_ff_input/FULL_N (net)                   4         0.03                0.00       0.14 r
+  adder_ff_input/FULL_N (FIFO2_00000040_1)                                    0.00       0.14 r
+  RDY_ma_put_operands (net)                               0.03                0.00       0.14 r
+  RDY_ma_put_operands (out)                                         0.12      0.00       0.14 r
+  data arrival time                                                                      0.14
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.14
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.16
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_33_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[33]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_33_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_33_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[33] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[33] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[33] (net)                                0.01                0.00       0.13 r
+  mav_get_result[33] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_31_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[31]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_31_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_31_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[31] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[31] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[31] (net)                                0.01                0.00       0.13 r
+  mav_get_result[31] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_27_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[27]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_27_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_27_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[27] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[27] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[27] (net)                                0.01                0.00       0.13 r
+  mav_get_result[27] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_23_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[23]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_23_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_23_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[23] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[23] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[23] (net)                                0.01                0.00       0.13 r
+  mav_get_result[23] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_21_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[21]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_21_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_21_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[21] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[21] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[21] (net)                                0.01                0.00       0.13 r
+  mav_get_result[21] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_19_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[19]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_19_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_19_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[19] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[19] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[19] (net)                                0.01                0.00       0.13 r
+  mav_get_result[19] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_17_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[17]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_17_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_17_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[17] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[17] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[17] (net)                                0.01                0.00       0.13 r
+  mav_get_result[17] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_14_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[14]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_14_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_14_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[14] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[14] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[14] (net)                                0.01                0.00       0.13 r
+  mav_get_result[14] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_13_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[13]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_13_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_13_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[13] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[13] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[13] (net)                                0.01                0.00       0.13 r
+  mav_get_result[13] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_10_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[10]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_10_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_10_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[10] (net)               2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[10] (FIFO2_00000024_1)                                0.00       0.13 r
+  mav_get_result[10] (net)                                0.01                0.00       0.13 r
+  mav_get_result[10] (out)                                          0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_9_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[9]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_9_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_9_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[9] (net)                2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[9] (FIFO2_00000024_1)                                 0.00       0.13 r
+  mav_get_result[9] (net)                                 0.01                0.00       0.13 r
+  mav_get_result[9] (out)                                           0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_8_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[8]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_8_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_8_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[8] (net)                2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[8] (FIFO2_00000024_1)                                 0.00       0.13 r
+  mav_get_result[8] (net)                                 0.01                0.00       0.13 r
+  mav_get_result[8] (out)                                           0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_7_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[7]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_7_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_7_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[7] (net)                2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[7] (FIFO2_00000024_1)                                 0.00       0.13 r
+  mav_get_result[7] (net)                                 0.01                0.00       0.13 r
+  mav_get_result[7] (out)                                           0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_6_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[6]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_6_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_6_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[6] (net)                2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[6] (FIFO2_00000024_1)                                 0.00       0.13 r
+  mav_get_result[6] (net)                                 0.01                0.00       0.13 r
+  mav_get_result[6] (out)                                           0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_5_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[5]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_5_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_5_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[5] (net)                2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[5] (FIFO2_00000024_1)                                 0.00       0.13 r
+  mav_get_result[5] (net)                                 0.01                0.00       0.13 r
+  mav_get_result[5] (out)                                           0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_4_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[4]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_4_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_4_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[4] (net)                2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[4] (FIFO2_00000024_1)                                 0.00       0.13 r
+  mav_get_result[4] (net)                                 0.01                0.00       0.13 r
+  mav_get_result[4] (out)                                           0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_0_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[0]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_0_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_0_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.13       0.13 r
+  adder_ff_output/D_OUT[0] (net)                2         0.01                0.00       0.13 r
+  adder_ff_output/D_OUT[0] (FIFO2_00000024_1)                                 0.00       0.13 r
+  mav_get_result[0] (net)                                 0.01                0.00       0.13 r
+  mav_get_result[0] (out)                                           0.10      0.00       0.13 r
+  data arrival time                                                                      0.13
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.13
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.17
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_35_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[35]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_35_/CK (SAEDRVT14_FDP_V2LP_0P5)     0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_35_/Q (SAEDRVT14_FDP_V2LP_0P5)      0.10      0.12       0.12 r
+  adder_ff_output/D_OUT[35] (net)               2         0.01                0.00       0.12 r
+  adder_ff_output/D_OUT[35] (FIFO2_00000024_1)                                0.00       0.12 r
+  mav_get_result[35] (net)                                0.01                0.00       0.12 r
+  mav_get_result[35] (out)                                          0.10      0.00       0.12 r
+  data arrival time                                                                      0.12
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.12
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.18
+
+
+  Startpoint: adder_ff_output/data0_reg_reg_1_
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: mav_get_result[1]
+            (output port clocked by CLK)
+  Path Group: f2o
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mkDUT              8000                  saed14rvt_base_ss0p72v125c
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  adder_ff_output/data0_reg_reg_1_/CK (SAEDRVT14_FDP_V2LP_0P5)      0.00      0.00       0.00 r
+  adder_ff_output/data0_reg_reg_1_/Q (SAEDRVT14_FDP_V2LP_0P5)       0.10      0.12       0.12 r
+  adder_ff_output/D_OUT[1] (net)                2         0.01                0.00       0.12 r
+  adder_ff_output/D_OUT[1] (FIFO2_00000024_1)                                 0.00       0.12 r
+  mav_get_result[1] (net)                                 0.01                0.00       0.12 r
+  mav_get_result[1] (out)                                           0.10      0.00       0.12 r
+  data arrival time                                                                      0.12
+
+  clock CLK (rise edge)                                                       1.50       1.50
+  clock network delay (ideal)                                                 0.00       1.50
+  clock uncertainty                                                          -0.05       1.45
+  output external delay                                                      -0.15       1.30
+  data required time                                                                     1.30
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.30
+  data arrival time                                                                     -0.12
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            1.18
+
+
+1

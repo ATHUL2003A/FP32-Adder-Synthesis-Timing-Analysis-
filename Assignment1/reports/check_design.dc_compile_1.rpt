@@ -1,0 +1,16 @@
+ 
+****************************************
+check_design summary:
+Version:     U-2022.12
+Date:        Thu Sep 17 23:44:30 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      2
+    Unconnected ports (LINT-28)                                     2
+--------------------------------------------------------------------------------
+
+Warning: In design 'FIFO2_00000040_1', port 'CLR' is not connected to any nets. (LINT-28)
+Warning: In design 'FIFO2_00000024_1', port 'CLR' is not connected to any nets. (LINT-28)
+1
